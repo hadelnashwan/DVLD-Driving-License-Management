@@ -1,0 +1,488 @@
+﻿namespace DVLD_Project.License.Internaonal_License.Controls
+{
+    partial class ctrDriverInternationalLicenseInfo
+    {
+        /// <summary> 
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary> 
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Component Designer generated code
+
+        /// <summary> 
+        /// Required method for Designer support - do not modify 
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ctrDriverInternationalLicenseInfo));
+            this.gbDriverLicenseinfo = new System.Windows.Forms.GroupBox();
+            this.lbIntLicenseID = new System.Windows.Forms.Label();
+            this.lbExpireDate = new System.Windows.Forms.Label();
+            this.lbDriverID = new System.Windows.Forms.Label();
+            this.lbDateOfBirth = new System.Windows.Forms.Label();
+            this.lbIsActive = new System.Windows.Forms.Label();
+            this.lbIssueDate = new System.Windows.Forms.Label();
+            this.lbGendor = new System.Windows.Forms.Label();
+            this.lbNationalNO = new System.Windows.Forms.Label();
+            this.lbLicenseClassID = new System.Windows.Forms.Label();
+            this.lbName = new System.Windows.Forms.Label();
+            this.pictureBox14 = new System.Windows.Forms.PictureBox();
+            this.pictureBox13 = new System.Windows.Forms.PictureBox();
+            this.pictureBox12 = new System.Windows.Forms.PictureBox();
+            this.pictureBox11 = new System.Windows.Forms.PictureBox();
+            this.pictureBox10 = new System.Windows.Forms.PictureBox();
+            this.pictureBox6 = new System.Windows.Forms.PictureBox();
+            this.pictureBox5 = new System.Windows.Forms.PictureBox();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.label12 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.pbPersonImage = new System.Windows.Forms.PictureBox();
+            this.gbDriverLicenseinfo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbPersonImage)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // gbDriverLicenseinfo
+            // 
+            this.gbDriverLicenseinfo.Controls.Add(this.pbPersonImage);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbIntLicenseID);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbExpireDate);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbDriverID);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbDateOfBirth);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbIsActive);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbIssueDate);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbGendor);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbNationalNO);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbLicenseClassID);
+            this.gbDriverLicenseinfo.Controls.Add(this.lbName);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox14);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox13);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox12);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox11);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox10);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox6);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox5);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox4);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox3);
+            this.gbDriverLicenseinfo.Controls.Add(this.pictureBox2);
+            this.gbDriverLicenseinfo.Controls.Add(this.label12);
+            this.gbDriverLicenseinfo.Controls.Add(this.label11);
+            this.gbDriverLicenseinfo.Controls.Add(this.label10);
+            this.gbDriverLicenseinfo.Controls.Add(this.label9);
+            this.gbDriverLicenseinfo.Controls.Add(this.label8);
+            this.gbDriverLicenseinfo.Controls.Add(this.label7);
+            this.gbDriverLicenseinfo.Controls.Add(this.label6);
+            this.gbDriverLicenseinfo.Controls.Add(this.label5);
+            this.gbDriverLicenseinfo.Controls.Add(this.label4);
+            this.gbDriverLicenseinfo.Controls.Add(this.label3);
+            this.gbDriverLicenseinfo.Location = new System.Drawing.Point(16, 3);
+            this.gbDriverLicenseinfo.Name = "gbDriverLicenseinfo";
+            this.gbDriverLicenseinfo.Size = new System.Drawing.Size(1002, 400);
+            this.gbDriverLicenseinfo.TabIndex = 1;
+            this.gbDriverLicenseinfo.TabStop = false;
+            this.gbDriverLicenseinfo.Text = "Driver International License Info";
+            // 
+            // lbIntLicenseID
+            // 
+            this.lbIntLicenseID.AutoSize = true;
+            this.lbIntLicenseID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbIntLicenseID.Location = new System.Drawing.Point(217, 200);
+            this.lbIntLicenseID.Name = "lbIntLicenseID";
+            this.lbIntLicenseID.Size = new System.Drawing.Size(17, 18);
+            this.lbIntLicenseID.TabIndex = 41;
+            this.lbIntLicenseID.Text = "?";
+            // 
+            // lbExpireDate
+            // 
+            this.lbExpireDate.AutoSize = true;
+            this.lbExpireDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbExpireDate.Location = new System.Drawing.Point(594, 308);
+            this.lbExpireDate.Name = "lbExpireDate";
+            this.lbExpireDate.Size = new System.Drawing.Size(17, 18);
+            this.lbExpireDate.TabIndex = 40;
+            this.lbExpireDate.Text = "?";
+            // 
+            // lbDriverID
+            // 
+            this.lbDriverID.AutoSize = true;
+            this.lbDriverID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbDriverID.Location = new System.Drawing.Point(594, 268);
+            this.lbDriverID.Name = "lbDriverID";
+            this.lbDriverID.Size = new System.Drawing.Size(17, 18);
+            this.lbDriverID.TabIndex = 39;
+            this.lbDriverID.Text = "?";
+            // 
+            // lbDateOfBirth
+            // 
+            this.lbDateOfBirth.AutoSize = true;
+            this.lbDateOfBirth.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbDateOfBirth.Location = new System.Drawing.Point(594, 223);
+            this.lbDateOfBirth.Name = "lbDateOfBirth";
+            this.lbDateOfBirth.Size = new System.Drawing.Size(17, 18);
+            this.lbDateOfBirth.TabIndex = 38;
+            this.lbDateOfBirth.Text = "?";
+            // 
+            // lbIsActive
+            // 
+            this.lbIsActive.AutoSize = true;
+            this.lbIsActive.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbIsActive.Location = new System.Drawing.Point(594, 182);
+            this.lbIsActive.Name = "lbIsActive";
+            this.lbIsActive.Size = new System.Drawing.Size(17, 18);
+            this.lbIsActive.TabIndex = 37;
+            this.lbIsActive.Text = "?";
+            // 
+            // lbIssueDate
+            // 
+            this.lbIssueDate.AutoSize = true;
+            this.lbIssueDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbIssueDate.Location = new System.Drawing.Point(217, 346);
+            this.lbIssueDate.Name = "lbIssueDate";
+            this.lbIssueDate.Size = new System.Drawing.Size(17, 18);
+            this.lbIssueDate.TabIndex = 33;
+            this.lbIssueDate.Text = "?";
+            // 
+            // lbGendor
+            // 
+            this.lbGendor.AutoSize = true;
+            this.lbGendor.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbGendor.Location = new System.Drawing.Point(217, 299);
+            this.lbGendor.Name = "lbGendor";
+            this.lbGendor.Size = new System.Drawing.Size(17, 18);
+            this.lbGendor.TabIndex = 32;
+            this.lbGendor.Text = "?";
+            // 
+            // lbNationalNO
+            // 
+            this.lbNationalNO.AutoSize = true;
+            this.lbNationalNO.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbNationalNO.Location = new System.Drawing.Point(217, 249);
+            this.lbNationalNO.Name = "lbNationalNO";
+            this.lbNationalNO.Size = new System.Drawing.Size(17, 18);
+            this.lbNationalNO.TabIndex = 31;
+            this.lbNationalNO.Text = "?";
+            // 
+            // lbLicenseClassID
+            // 
+            this.lbLicenseClassID.AutoSize = true;
+            this.lbLicenseClassID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbLicenseClassID.Location = new System.Drawing.Point(217, 149);
+            this.lbLicenseClassID.Name = "lbLicenseClassID";
+            this.lbLicenseClassID.Size = new System.Drawing.Size(17, 18);
+            this.lbLicenseClassID.TabIndex = 30;
+            this.lbLicenseClassID.Text = "?";
+            // 
+            // lbName
+            // 
+            this.lbName.AutoSize = true;
+            this.lbName.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.lbName.Location = new System.Drawing.Point(217, 109);
+            this.lbName.Name = "lbName";
+            this.lbName.Size = new System.Drawing.Size(17, 18);
+            this.lbName.TabIndex = 29;
+            this.lbName.Text = "?";
+            // 
+            // pictureBox14
+            // 
+            this.pictureBox14.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox14.Image")));
+            this.pictureBox14.Location = new System.Drawing.Point(160, 191);
+            this.pictureBox14.Name = "pictureBox14";
+            this.pictureBox14.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox14.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox14.TabIndex = 27;
+            this.pictureBox14.TabStop = false;
+            // 
+            // pictureBox13
+            // 
+            this.pictureBox13.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox13.Image")));
+            this.pictureBox13.Location = new System.Drawing.Point(510, 317);
+            this.pictureBox13.Name = "pictureBox13";
+            this.pictureBox13.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox13.TabIndex = 26;
+            this.pictureBox13.TabStop = false;
+            // 
+            // pictureBox12
+            // 
+            this.pictureBox12.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox12.Image")));
+            this.pictureBox12.Location = new System.Drawing.Point(510, 223);
+            this.pictureBox12.Name = "pictureBox12";
+            this.pictureBox12.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox12.TabIndex = 25;
+            this.pictureBox12.TabStop = false;
+            // 
+            // pictureBox11
+            // 
+            this.pictureBox11.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox11.Image")));
+            this.pictureBox11.Location = new System.Drawing.Point(510, 268);
+            this.pictureBox11.Name = "pictureBox11";
+            this.pictureBox11.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox11.TabIndex = 24;
+            this.pictureBox11.TabStop = false;
+            // 
+            // pictureBox10
+            // 
+            this.pictureBox10.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox10.Image")));
+            this.pictureBox10.Location = new System.Drawing.Point(510, 182);
+            this.pictureBox10.Name = "pictureBox10";
+            this.pictureBox10.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox10.TabIndex = 23;
+            this.pictureBox10.TabStop = false;
+            // 
+            // pictureBox6
+            // 
+            this.pictureBox6.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox6.Image")));
+            this.pictureBox6.Location = new System.Drawing.Point(160, 346);
+            this.pictureBox6.Name = "pictureBox6";
+            this.pictureBox6.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox6.TabIndex = 19;
+            this.pictureBox6.TabStop = false;
+            // 
+            // pictureBox5
+            // 
+            this.pictureBox5.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox5.Image")));
+            this.pictureBox5.Location = new System.Drawing.Point(160, 299);
+            this.pictureBox5.Name = "pictureBox5";
+            this.pictureBox5.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox5.TabIndex = 18;
+            this.pictureBox5.TabStop = false;
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
+            this.pictureBox4.Location = new System.Drawing.Point(160, 249);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox4.TabIndex = 17;
+            this.pictureBox4.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
+            this.pictureBox3.Location = new System.Drawing.Point(160, 140);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox3.TabIndex = 16;
+            this.pictureBox3.TabStop = false;
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
+            this.pictureBox2.Location = new System.Drawing.Point(160, 100);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(23, 27);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox2.TabIndex = 15;
+            this.pictureBox2.TabStop = false;
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.Location = new System.Drawing.Point(23, 346);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(98, 18);
+            this.label12.TabIndex = 11;
+            this.label12.Text = "Issue Date :";
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.Location = new System.Drawing.Point(23, 308);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(74, 18);
+            this.label11.TabIndex = 10;
+            this.label11.Text = "Gendor :";
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.Location = new System.Drawing.Point(23, 249);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(120, 18);
+            this.label10.TabIndex = 9;
+            this.label10.Text = "National NO.  :";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Location = new System.Drawing.Point(23, 191);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(97, 18);
+            this.label9.TabIndex = 8;
+            this.label9.Text = "License ID :";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Location = new System.Drawing.Point(23, 100);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(62, 18);
+            this.label8.TabIndex = 7;
+            this.label8.Text = "Name :";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(23, 149);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(115, 18);
+            this.label7.TabIndex = 6;
+            this.label7.Text = "Int.License ID:";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(355, 317);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(128, 18);
+            this.label6.TabIndex = 5;
+            this.label6.Text = "Expiration Date:";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(399, 268);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(84, 18);
+            this.label5.TabIndex = 4;
+            this.label5.Text = "Driver ID :";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(368, 232);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(116, 18);
+            this.label4.TabIndex = 3;
+            this.label4.Text = "Date Of Birth :";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(399, 182);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(85, 18);
+            this.label3.TabIndex = 2;
+            this.label3.Text = "Is Active? ";
+            // 
+            // pbPersonImage
+            // 
+            this.pbPersonImage.Image = global::DVLD_Project.Properties.Resources.icons8_ask_48;
+            this.pbPersonImage.Location = new System.Drawing.Point(837, 182);
+            this.pbPersonImage.Name = "pbPersonImage";
+            this.pbPersonImage.Size = new System.Drawing.Size(133, 134);
+            this.pbPersonImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbPersonImage.TabIndex = 42;
+            this.pbPersonImage.TabStop = false;
+            // 
+            // ctrDriverInternationalLicenseInfo
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.gbDriverLicenseinfo);
+            this.Name = "ctrDriverInternationalLicenseInfo";
+            this.Size = new System.Drawing.Size(1031, 422);
+            this.gbDriverLicenseinfo.ResumeLayout(false);
+            this.gbDriverLicenseinfo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbPersonImage)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.GroupBox gbDriverLicenseinfo;
+        private System.Windows.Forms.Label lbIntLicenseID;
+        private System.Windows.Forms.Label lbExpireDate;
+        private System.Windows.Forms.Label lbDriverID;
+        private System.Windows.Forms.Label lbDateOfBirth;
+        private System.Windows.Forms.Label lbIsActive;
+        private System.Windows.Forms.Label lbIssueDate;
+        private System.Windows.Forms.Label lbGendor;
+        private System.Windows.Forms.Label lbNationalNO;
+        private System.Windows.Forms.Label lbLicenseClassID;
+        private System.Windows.Forms.Label lbName;
+        private System.Windows.Forms.PictureBox pictureBox14;
+        private System.Windows.Forms.PictureBox pictureBox13;
+        private System.Windows.Forms.PictureBox pictureBox12;
+        private System.Windows.Forms.PictureBox pictureBox11;
+        private System.Windows.Forms.PictureBox pictureBox10;
+        private System.Windows.Forms.PictureBox pictureBox6;
+        private System.Windows.Forms.PictureBox pictureBox5;
+        private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.PictureBox pbPersonImage;
+    }
+}

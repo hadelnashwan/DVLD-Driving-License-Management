@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B74946D5-59C2-43E8-9A9B-2E81C5B4BF16}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DVLD_Project</RootNamespace>
+    <AssemblyName>DVLD Project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Win32Resource>
+    </Win32Resource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Applications\Application Taype\fmEditApplicationType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Application Taype\fmEditApplicationType.Designer.cs">
+      <DependentUpon>fmEditApplicationType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Application Taype\fmListApplicationType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Application Taype\fmListApplicationType.Designer.cs">
+      <DependentUpon>fmListApplicationType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\ctrDriverLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\ctrDriverLicenseInfo.Designer.cs">
+      <DependentUpon>ctrDriverLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\ctrDrivingLicenseApplicationInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\ctrDrivingLicenseApplicationInfo.Designer.cs">
+      <DependentUpon>ctrDrivingLicenseApplicationInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\fmLocalDrivingLiecsensApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\fmLocalDrivingLiecsensApplication.Designer.cs">
+      <DependentUpon>fmLocalDrivingLiecsensApplication.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\fmAddEditLocaldrivingLicensecs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\fmAddEditLocaldrivingLicensecs.Designer.cs">
+      <DependentUpon>fmAddEditLocaldrivingLicensecs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\fmShowApplicationDetiels.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\LocalDrivingApplication\fmShowApplicationDetiels.Designer.cs">
+      <DependentUpon>fmShowApplicationDetiels.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Replace Lost &amp; Demaged License\fmReplaceLostOrDamageLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Replace Lost &amp; Demaged License\fmReplaceLostOrDamageLicense.Designer.cs">
+      <DependentUpon>fmReplaceLostOrDamageLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="clsUtil.cs" />
+    <Compile Include="License\DetinedLicense\fmDetainLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\DetinedLicense\fmDetainLicense.Designer.cs">
+      <DependentUpon>fmDetainLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\ReleaseDetainedLicense\fmListDetainLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\ReleaseDetainedLicense\fmListDetainLicense.Designer.cs">
+      <DependentUpon>fmListDetainLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\ReleaseDetainedLicense\fmReleaseDetainedLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\ReleaseDetainedLicense\fmReleaseDetainedLicense.Designer.cs">
+      <DependentUpon>fmReleaseDetainedLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Drivers\fmListdrivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Drivers\fmListdrivers.Designer.cs">
+      <DependentUpon>fmListdrivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Internaonal License\Controls\ctrDriverInternationalLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="License\Internaonal License\Controls\ctrDriverInternationalLicenseInfo.Designer.cs">
+      <DependentUpon>ctrDriverInternationalLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Internaonal License\fmDriverInternationalLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Internaonal License\fmDriverInternationalLicenseInfo.Designer.cs">
+      <DependentUpon>fmDriverInternationalLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Internaonal License\fmListInternationalLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Internaonal License\fmListInternationalLicense.Designer.cs">
+      <DependentUpon>fmListInternationalLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\International License\fmNewInternationalLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\International License\fmNewInternationalLicense.Designer.cs">
+      <DependentUpon>fmNewInternationalLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Local License\Controls\ctrDriverLicenseHistory.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="License\Local License\Controls\ctrDriverLicenseHistory.Designer.cs">
+      <DependentUpon>ctrDriverLicenseHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Local License\Controls\ctrDriverLicenseInfoWithFiltercs.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="License\Local License\Controls\ctrDriverLicenseInfoWithFiltercs.Designer.cs">
+      <DependentUpon>ctrDriverLicenseInfoWithFiltercs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Local License\fmIssueDrivingLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Local License\fmIssueDrivingLicense.Designer.cs">
+      <DependentUpon>fmIssueDrivingLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Local License\fmLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Local License\fmLicenseInfo.Designer.cs">
+      <DependentUpon>fmLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applications\Renew Local driving License Application\fmRenewLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applications\Renew Local driving License Application\fmRenewLicense.Designer.cs">
+      <DependentUpon>fmRenewLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\fmShowLicenseHisotry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\fmShowLicenseHisotry.Designer.cs">
+      <DependentUpon>fmShowLicenseHisotry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login\clsGlobal.cs" />
+    <Compile Include="People\Controls\ucPersonInfoCardWithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="People\Controls\ucPersonInfoCardWithFilter.Designer.cs">
+      <DependentUpon>ucPersonInfoCardWithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\fmAddEditShow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\fmAddEditShow.Designer.cs">
+      <DependentUpon>fmAddEditShow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\fmAddNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\fmAddNew.Designer.cs">
+      <DependentUpon>fmAddNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FmMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FmMainForm.Designer.cs">
+      <DependentUpon>FmMainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\fmFindPerson.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\fmFindPerson.Designer.cs">
+      <DependentUpon>fmFindPerson.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\fmListPeople.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="People\fmListPeople.Designer.cs">
+      <DependentUpon>fmListPeople.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login\fmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\fmLogin.Designer.cs">
+      <DependentUpon>fmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\Controls\PersonInfoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="People\Controls\PersonInfoControl.Designer.cs">
+      <DependentUpon>PersonInfoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="People\Controls\UCPersonInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="People\Controls\UCPersonInfo.Designer.cs">
+      <DependentUpon>UCPersonInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="People\Controls\ucShowDetiels.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="People\Controls\ucShowDetiels.Designer.cs">
+      <DependentUpon>ucShowDetiels.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\fmTakeTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\fmTakeTest.Designer.cs">
+      <DependentUpon>fmTakeTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Type\Controls\ctrScheduleTests.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Type\Controls\ctrScheduleTests.Designer.cs">
+      <DependentUpon>ctrScheduleTests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmEditTestType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmEditTestType.Designer.cs">
+      <DependentUpon>fmEditTestType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmListTestsType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmListTestsType.Designer.cs">
+      <DependentUpon>fmListTestsType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmScheduleTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmScheduleTest.Designer.cs">
+      <DependentUpon>fmScheduleTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmVisionTestAppoietment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Test Type\fmVisionTestAppoietment.Designer.cs">
+      <DependentUpon>fmVisionTestAppoietment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\Controls\currentUserInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="User\Controls\currentUserInfo.Designer.cs">
+      <DependentUpon>currentUserInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\fmAddNewUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\fmAddNewUser.Designer.cs">
+      <DependentUpon>fmAddNewUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\fmChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\fmChangePassword.Designer.cs">
+      <DependentUpon>fmChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\fmManageUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\fmManageUser.Designer.cs">
+      <DependentUpon>fmManageUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\fmShowUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\fmShowUser.Designer.cs">
+      <DependentUpon>fmShowUser.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Applications\Application Taype\fmEditApplicationType.resx">
+      <DependentUpon>fmEditApplicationType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Application Taype\fmListApplicationType.resx">
+      <DependentUpon>fmListApplicationType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\LocalDrivingApplication\ctrDriverLicenseInfo.resx">
+      <DependentUpon>ctrDriverLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\LocalDrivingApplication\ctrDrivingLicenseApplicationInfo.resx">
+      <DependentUpon>ctrDrivingLicenseApplicationInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\LocalDrivingApplication\fmLocalDrivingLiecsensApplication.resx">
+      <DependentUpon>fmLocalDrivingLiecsensApplication.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\LocalDrivingApplication\fmAddEditLocaldrivingLicensecs.resx">
+      <DependentUpon>fmAddEditLocaldrivingLicensecs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\LocalDrivingApplication\fmShowApplicationDetiels.resx">
+      <DependentUpon>fmShowApplicationDetiels.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Replace Lost &amp; Demaged License\fmReplaceLostOrDamageLicense.resx">
+      <DependentUpon>fmReplaceLostOrDamageLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\DetinedLicense\fmDetainLicense.resx">
+      <DependentUpon>fmDetainLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\ReleaseDetainedLicense\fmListDetainLicense.resx">
+      <DependentUpon>fmListDetainLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\ReleaseDetainedLicense\fmReleaseDetainedLicense.resx">
+      <DependentUpon>fmReleaseDetainedLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Drivers\fmListdrivers.resx">
+      <DependentUpon>fmListdrivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Internaonal License\Controls\ctrDriverInternationalLicenseInfo.resx">
+      <DependentUpon>ctrDriverInternationalLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Internaonal License\fmDriverInternationalLicenseInfo.resx">
+      <DependentUpon>fmDriverInternationalLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Internaonal License\fmListInternationalLicense.resx">
+      <DependentUpon>fmListInternationalLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\International License\fmNewInternationalLicense.resx">
+      <DependentUpon>fmNewInternationalLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\Controls\ctrDriverLicenseHistory.resx">
+      <DependentUpon>ctrDriverLicenseHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\Controls\ctrDriverLicenseInfoWithFiltercs.resx">
+      <DependentUpon>ctrDriverLicenseInfoWithFiltercs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\fmIssueDrivingLicense.resx">
+      <DependentUpon>fmIssueDrivingLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Local License\fmLicenseInfo.resx">
+      <DependentUpon>fmLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applications\Renew Local driving License Application\fmRenewLicense.resx">
+      <DependentUpon>fmRenewLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\fmShowLicenseHisotry.resx">
+      <DependentUpon>fmShowLicenseHisotry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\Controls\ucPersonInfoCardWithFilter.resx">
+      <DependentUpon>ucPersonInfoCardWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\fmAddEditShow.resx">
+      <DependentUpon>fmAddEditShow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\fmAddNew.resx">
+      <DependentUpon>fmAddNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FmMainForm.resx">
+      <DependentUpon>FmMainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\fmFindPerson.resx">
+      <DependentUpon>fmFindPerson.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\fmListPeople.resx">
+      <DependentUpon>fmListPeople.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\fmLogin.resx">
+      <DependentUpon>fmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\Controls\PersonInfoControl.resx">
+      <DependentUpon>PersonInfoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="People\Controls\UCPersonInfo.resx">
+      <DependentUpon>UCPersonInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="People\Controls\ucShowDetiels.resx">
+      <DependentUpon>ucShowDetiels.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\fmTakeTest.resx">
+      <DependentUpon>fmTakeTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Test Type\Controls\ctrScheduleTests.resx">
+      <DependentUpon>ctrScheduleTests.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Test Type\fmEditTestType.resx">
+      <DependentUpon>fmEditTestType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Test Type\fmListTestsType.resx">
+      <DependentUpon>fmListTestsType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Test Type\fmScheduleTest.resx">
+      <DependentUpon>fmScheduleTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Test Type\fmVisionTestAppoietment.resx">
+      <DependentUpon>fmVisionTestAppoietment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\Controls\currentUserInfo.resx">
+      <DependentUpon>currentUserInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\fmAddNewUser.resx">
+      <DependentUpon>fmAddNewUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\fmChangePassword.resx">
+      <DependentUpon>fmChangePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\fmManageUser.resx">
+      <DependentUpon>fmManageUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\fmShowUser.resx">
+      <DependentUpon>fmShowUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-inquiry-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-ask-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-ask-481.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-inquiry-481.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Login\txtFileLoginInfotxt.txt" />
+    <Content Include="Login\txtFileRemembermePasswordandUsername.txt" />
+    <None Include="Resources\icons8-vision-96.png" />
+    <None Include="Resources\written test.png" />
+    <None Include="Resources\street test.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BussinsLayer\BussinsLayer.csproj">
+      <Project>{1cf9c795-5b60-473b-a3f0-1fc3f071ce83}</Project>
+      <Name>BussinsLayer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
