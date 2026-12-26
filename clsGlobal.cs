@@ -14,8 +14,9 @@ namespace DVLD_Project.Login
     {
         public static clsUserBussinsLayer CurrentUser ;
 
-        private static string path = @"C:\Users\Lenovo\source\repos\DVLD Project\Login\txtFileRemembermePasswordandUsername.txt";
-
+private static string path = System.IO.Path.Combine(
+    AppDomain.CurrentDomain.BaseDirectory,
+    "credentials.txt");
         public static bool RemembermeAndPassword(string UserName,string Password)
         {
             try
