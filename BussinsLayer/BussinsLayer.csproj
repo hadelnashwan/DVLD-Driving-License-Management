@@ -58,7 +58,7 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DataAccessLayer\DataAccessLayer.csproj">
+    <ProjectReference Include="DataAccessLayer\DataAccessLayer.csproj">
       <Project>{c3a61bbc-2702-44f1-9f40-47dc8affce0a}</Project>
       <Name>DataAccessLayer</Name>
     </ProjectReference>
