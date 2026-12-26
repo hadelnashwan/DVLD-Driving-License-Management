@@ -54,7 +54,7 @@ C# · .NET Framework 4.7.2 · Windows Forms · SQL Server · ADO.NET
 
 | Login | Main screen |
 |---|---|
-| ![Login](screenshots/login.png) | ![Main](screenshots/main.png) |
+| ![Login]("C:\Users\Lenovo\Pictures\Screenshots\Screenshot 2026-12-26 205751.png") | ![Main]("C:\Users\Lenovo\Pictures\Screenshots\Screenshot 2026-12-26 210113.png") |
 
 ## What I Learned
 
