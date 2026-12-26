@@ -511,7 +511,7 @@
     <None Include="Resources\street test.png" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\BussinsLayer\BussinsLayer.csproj">
+    <ProjectReference Include="BussinsLayer\BussinsLayer.csproj">
       <Project>{1cf9c795-5b60-473b-a3f0-1fc3f071ce83}</Project>
       <Name>BussinsLayer</Name>
     </ProjectReference>
