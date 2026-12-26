@@ -46,9 +46,7 @@ C# · .NET Framework 4.7.2 · Windows Forms · SQL Server · ADO.NET
    ```
 4. Open `DVLD Project.sln` in Visual Studio and press **F5**.
 
-### Demo login
-- Username: `[your demo username]`
-- Password: `[your demo password]`
+
 
 ## Screenshots
 
