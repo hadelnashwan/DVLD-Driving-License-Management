@@ -422,6 +422,7 @@ FodyWeavers.xsd
 *.msm
 
 txtFileRemembermePasswordandUsername.txt
+[Bb]in/
 *.msp
 
 # Official VS Code C# Dev Kit Extension exclusion
