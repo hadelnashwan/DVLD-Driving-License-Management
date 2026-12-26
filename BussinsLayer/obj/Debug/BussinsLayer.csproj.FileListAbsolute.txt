@@ -1,9 +1,0 @@
-C:\Users\Lenovo\source\repos\BussinsLayer\bin\Debug\BussinsLayer.dll
-C:\Users\Lenovo\source\repos\BussinsLayer\bin\Debug\BussinsLayer.pdb
-C:\Users\Lenovo\source\repos\BussinsLayer\bin\Debug\DataAccessLayer.dll
-C:\Users\Lenovo\source\repos\BussinsLayer\bin\Debug\DataAccessLayer.pdb
-C:\Users\Lenovo\source\repos\BussinsLayer\obj\Debug\BussinsLayer.csproj.AssemblyReference.cache
-C:\Users\Lenovo\source\repos\BussinsLayer\obj\Debug\BussinsLayer.csproj.CoreCompileInputs.cache
-C:\Users\Lenovo\source\repos\BussinsLayer\obj\Debug\BussinsL.3E180B21.Up2Date
-C:\Users\Lenovo\source\repos\BussinsLayer\obj\Debug\BussinsLayer.dll
-C:\Users\Lenovo\source\repos\BussinsLayer\obj\Debug\BussinsLayer.pdb
